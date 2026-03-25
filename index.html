@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vakhtang Tsintsadze | Web Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-name">VT<span class="dot">.</span></div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Work</a></li>
+        <li><a href="projects.html" class="nav-projects-link">All Projects →</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">👋 Available for freelance</p>
+      <h1 class="hero-title">
+        Vakhtang<br>
+        <span class="hero-accent">Tsintsadze</span>
+      </h1>
+      <p class="hero-sub">Web Developer · Full-Stack · Python · JS</p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn-primary">See My Work</a>
+        <a href="#contact" class="btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-glow"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section reveal">
+    <div class="section-inner">
+      <span class="section-tag">01 — About</span>
+      <h2 class="section-title">Who I am</h2>
+      <p class="section-body">
+        I'm a passionate web developer with hands-on experience in HTML, CSS, JavaScript, and Python.
+        I build things for the web — from snappy front-end interfaces to full-stack Django applications.
+        Currently growing fast and eager to take on freelance projects.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section reveal">
+    <div class="section-inner">
+      <span class="section-tag">02 — Skills</span>
+      <h2 class="section-title">What I work with</h2>
+      <div class="skills-grid">
+        <div class="skill-chip">JavaScript</div>
+        <div class="skill-chip">HTML5</div>
+        <div class="skill-chip">CSS3</div>
+        <div class="skill-chip">Python</div>
+        <div class="skill-chip">Django</div>
+        <div class="skill-chip">REST APIs</div>
+        <div class="skill-chip">Git</div>
+        <div class="skill-chip">Responsive Design</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio" class="section reveal">
+    <div class="section-inner wide">
+      <span class="section-tag">03 — Work</span>
+      <div class="portfolio-header">
+        <h2 class="section-title">Featured Projects</h2>
+        <a href="projects.html" class="view-all">View all →</a>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/Screenshot 2025-04-04 180959.png" alt="Weather App" onerror="this.parentElement.classList.add('no-img')">
+            <div class="project-fallback">🌤️</div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag-label">Back-End · API</span>
+            <h3>Weather App</h3>
+            <p>Real-time weather from OpenWeatherMap. City search, live data, clean UI.</p>
+            <a href="https://vakhtangtsintsadze777.github.io/Weather-app/" target="_blank" class="project-link">View Live ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/Screenshot 2025-04-04 180947.png" alt="Contact Form" onerror="this.parentElement.classList.add('no-img')">
+            <div class="project-fallback">📋</div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag-label">Front-End · Forms</span>
+            <h3>Contact Form</h3>
+            <p>Validated contact form with error states and smooth submission flow.</p>
+            <a href="https://vakhtangtsintsadze777.github.io/Homework-12/" target="_blank" class="project-link">View Live ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img-wrap">
+            <img src="images/Screenshot 2025-04-04 181253.png" alt="Pottery Shop" onerror="this.parentElement.classList.add('no-img')">
+            <div class="project-fallback">🏺</div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag-label">Full-Stack · Django</span>
+            <h3>Pottery Shop</h3>
+            <p>Full e-commerce app — cart, orders, user auth, admin panel. Django + Python.</p>
+            <a href="https://github.com/VakhtangTsintsadze777/Final_python" target="_blank" class="project-link">GitHub ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section reveal">
+    <div class="section-inner contact-wrap">
+      <span class="section-tag">04 — Contact</span>
+      <h2 class="section-title">Let's work together</h2>
+      <p class="section-body">Have a project in mind? Send me a message.</p>
+
+      <form action="https://formspree.io/f/xojknlwk" method="POST" class="contact-form" id="contact-form">
+        <div class="field-wrap">
+          <label>Your Email</label>
+          <input type="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field-wrap">
+          <label>Message</label>
+          <textarea name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn-primary full-width">Send Message →</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2024 Vakhtang Tsintsadze</span>
+    <a href="https://github.com/VakhtangTsintsadze777" target="_blank">GitHub ↗</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

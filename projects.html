@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Vakhtang Tsintsadze</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-name"><a href="index.html" style="text-decoration:none;color:inherit">VT<span class="dot">.</span></a></div>
+    <nav>
+      <ul>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#skills">Skills</a></li>
+        <li><a href="index.html#portfolio">Work</a></li>
+        <li><a href="projects.html" class="nav-projects-link active">All Projects</a></li>
+        <li><a href="index.html#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <span class="section-tag">My Projects</span>
+    <h1 class="page-hero-title">Everything I've built</h1>
+    <p class="page-hero-sub">A full archive of my work — web apps, experiments, and side projects.</p>
+  </div>
+
+  <!-- =====================================================
+       HOW TO ADD A NEW PROJECT:
+       Copy one <div class="project-card"> block below,
+       paste it inside .projects-grid, and update:
+         - project-tag-label  (your tech stack)
+         - <h3>               (project title)
+         - <p>                (short description)
+         - <a href="">        (link to live site or GitHub)
+         - <img src="">       (screenshot path)
+       That's it! ✅
+  ====================================================== -->
+
+  <section class="section">
+    <div class="section-inner wide">
+
+      <!-- FILTER BUTTONS -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="front-end">Front-End</button>
+        <button class="filter-btn" data-filter="back-end">Back-End</button>
+        <button class="filter-btn" data-filter="full-stack">Full-Stack</button>
+      </div>
+
+      <div class="projects-grid all-projects" id="projects-grid">
+
+        <!-- ── PROJECT 1 ── -->
+        <div class="project-card" data-type="back-end">
+          <div class="project-img-wrap">
+            <img src="images/Screenshot 2025-04-04 180959.png" alt="Weather App" onerror="this.parentElement.classList.add('no-img')">
+            <div class="project-fallback">🌤️</div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag-label">Back-End · API</span>
+            <h3>Weather App</h3>
+            <p>Real-time weather from OpenWeatherMap. City search, live data, clean UI.</p>
+            <a href="https://vakhtangtsintsadze777.github.io/Weather-app/" target="_blank" class="project-link">View Live ↗</a>
+          </div>
+        </div>
+
+        <!-- ── PROJECT 2 ── -->
+        <div class="project-card" data-type="front-end">
+          <div class="project-img-wrap">
+            <img src="images/Screenshot 2025-04-04 180947.png" alt="Contact Form" onerror="this.parentElement.classList.add('no-img')">
+            <div class="project-fallback">📋</div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag-label">Front-End · Forms</span>
+            <h3>Contact Form</h3>
+            <p>Validated contact form with error states and smooth submission flow.</p>
+            <a href="https://vakhtangtsintsadze777.github.io/Homework-12/" target="_blank" class="project-link">View Live ↗</a>
+          </div>
+        </div>
+
+        <!-- ── PROJECT 3 ── -->
+        <div class="project-card" data-type="full-stack">
+          <div class="project-img-wrap">
+            <img src="images/Screenshot 2025-04-04 181253.png" alt="Pottery Shop" onerror="this.parentElement.classList.add('no-img')">
+            <div class="project-fallback">🏺</div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag-label">Full-Stack · Django</span>
+            <h3>Pottery Shop</h3>
+            <p>Full e-commerce app — cart, orders, user auth, admin panel. Django + Python.</p>
+            <a href="https://github.com/VakhtangTsintsadze777/Final_python" target="_blank" class="project-link">GitHub ↗</a>
+          </div>
+        </div>
+
+        <!-- ══════════════════════════════════════════
+             ADD YOUR NEXT PROJECT BELOW THIS LINE
+             (copy one of the blocks above and edit it)
+        ══════════════════════════════════════════ -->
+        <div class="project-card" data-type="full-stack">
+          <div class="project-img-wrap">
+            <img src="images/Screenshot 2025-04-04 181253.png" alt="Pottery Shop" onerror="this.parentElement.classList.add('no-img')">
+            <div class="project-fallback">🎸</div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag-label">Full-Stack · Django</span>
+            <h3>Guitars site</h3>
+            <p>Full e-commerce app — cart, orders, user auth, admin panel. Django + Python.</p>
+            <a href="https://github.com/VakhtangTsintsadze777/Final_python" target="_blank" class="project-link">GitHub ↗</a>
+          </div>
+        </div>
+
+      </div><!-- end .projects-grid -->
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© 2024 Vakhtang Tsintsadze</span>
+    <a href="https://github.com/VakhtangTsintsadze777" target="_blank">GitHub ↗</a>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Filter logic for projects page
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        const filter = this.dataset.filter;
+        document.querySelectorAll('.project-card').forEach(card => {
+          if (filter === 'all' || card.dataset.type === filter) {
+            card.style.display = '';
+            card.style.animation = 'fadeUp 0.4s ease both';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
